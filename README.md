@@ -1,4 +1,4 @@
-<!--
+﻿<!--
   Premium GitHub Profile README
   https://github.com/Pandeyraju07
 -->
@@ -11,14 +11,15 @@
 
 <div align="center">
 
-### Java Backend Engineer · Spring Boot · Android (Kotlin)
+### Java Backend Engineer • Spring Boot • Android (Kotlin)
 
-**Recruiters:** I build production enterprise backends and ship Android clients that talk cleanly to Spring Boot APIs.
+**Recruiters & Engineering Leaders:** I build production enterprise backends and ship Android clients that talk cleanly to Spring Boot APIs.
 
 <br/>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Explore_Work-0F172A?style=for-the-badge&logo=vercel&logoColor=60A5FA)](https://raju-kumar-pandey-portfolio.vercel.app)
-[![Hire](https://img.shields.io/badge/Status-Open_to_Opportunities-022C22?style=for-the-badge&logo=checkmarx&logoColor=4ADE80)](mailto:pandeyraju071@gmail.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Explore_Live-0F172A?style=for-the-badge&logo=vercel&logoColor=60A5FA)](https://raju-kumar-pandey-portfolio.vercel.app)
+[![Custom Domain](https://img.shields.io/badge/Website-rajukumarpandey.dev-0F6CBD?style=for-the-badge&logo=safari&logoColor=white)](https://rajukumarpandey.dev)
+[![Status](https://img.shields.io/badge/Status-Open_to_Opportunities-022C22?style=for-the-badge&logo=checkmarx&logoColor=4ADE80)](mailto:pandeyraju071@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Let's_Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/raju-kumar-pandey/)
 [![Email](https://img.shields.io/badge/Email-pandeyraju071@gmail.com-111827?style=for-the-badge&logo=gmail&logoColor=EA4335)](mailto:pandeyraju071@gmail.com)
 
@@ -28,128 +29,105 @@
 
 ## Recruiter Snapshot
 
-| | |
+| Key Metric | Detail |
 | :--- | :--- |
-| **Role target** | Java Backend / Spring Boot / Android Engineer |
-| **Location** | Noida, India · Open to hybrid / remote |
-| **Strength** | Secure REST APIs, JWT + RBAC, RabbitMQ workflows, Kotlin Android |
-| **Proof** | [Live portfolio + app demos](https://raju-kumar-pandey-portfolio.vercel.app) |
-| **Cadence** | Shipping code **daily** — backend labs, DSA, and product polish |
+| **Role Focus** | Java Backend Developer / Spring Boot Engineer / Android Developer |
+| **Location** | Noida, Uttar Pradesh, India • Open to Hybrid / Remote / Relocation |
+| **Core Strengths** | 100+ Secure REST APIs, JWT + RBAC, RabbitMQ Pipelines, JPA/Hibernate, MySQL, Kotlin Android |
+| **Production Experience** | Java Backend Developer at **Emerald Business Ventures Pvt. Ltd.** (May 2025 – Present) |
+| **Proof & Case Studies** | [Live Portfolio with Interactive System Architecture](https://raju-kumar-pandey-portfolio.vercel.app) |
+| **Academic Foundation** | B.Tech. in Computer Science & Engineering (CGPA: 7.9/10) |
+| **Algorithms** | **300+ Problems Solved** across LeetCode & GeeksforGeeks |
 
 ---
 
-## What I Ship
+## What I Build & Ship
 
-Java Backend Developer with production experience across **HRMS**, **Prepaid Card**, **Expense**, **Fleet**, and **Wallet** platforms.
+Java Backend Developer with production experience across **HRMS**, **Prepaid Card Management**, **Expense Management**, **Fleet Card Management**, and **Wallet** platforms.
 
-I care about clean API contracts, secure auth, event-driven design, and Android UX that stays reliable against real backends.
+I care about strict API contracts, zero-trust security chains, event-driven messaging with DLQs, ACID transaction guarantees, and native Android UX that communicates reliably with Spring Boot microservices.
 
 <div align="center">
 
-| Impact | Detail |
+| Metric | Deliverable Scope |
 | :---: | :---: |
-| **100+** | REST APIs delivered |
-| **JWT + RBAC** | Auth across enterprise modules |
-| **RabbitMQ** | Event-driven card & HR workflows |
-| **300+** | DSA problems solved |
-| **7.9/10** | B.Tech CSE CGPA |
+| **100+** | Enterprise REST APIs Shipped |
+| **JWT + RBAC** | Stateless Auth across Enterprise Modules |
+| **RabbitMQ** | Asynchronous Event-Driven Card & HR Pipelines |
+| **300+** | DSA Problems Solved on LeetCode & GFG |
+| **7.9 / 10** | Academic CGPA in B.Tech CSE |
 
 </div>
 
 ---
 
-## Featured Work
+## Featured Work & Case Studies
 
 <div align="center">
 
-| Product | What recruiters should notice | Try it |
+| Enterprise Platform | Technical Scope | Explore |
 | :--- | :--- | :---: |
-| **Emerald HRMS** | Attendance, leave, payroll, roles — Spring Boot + Android | [Demo](https://raju-kumar-pandey-portfolio.vercel.app/demos/hrms) |
-| **Emerald Prepaid** | Card lifecycle, wallets, async approvals with RabbitMQ | [Demo](https://raju-kumar-pandey-portfolio.vercel.app/demos/prepaid) |
-| **Emerald Loans** | OTP login, eligibility, EMI calculator | [Demo](https://raju-kumar-pandey-portfolio.vercel.app/demos/emerald-loans) |
-| **NBFC Admin** | Ops dashboard + module-level RBAC | [Demo](https://raju-kumar-pandey-portfolio.vercel.app/demos/nbfc-admin) |
+| **Enterprise HRMS** | Employee onboarding, attendance, leave, payroll, shift scheduling, RBAC — Spring Boot + Android | [Case Study](https://raju-kumar-pandey-portfolio.vercel.app/#work) |
+| **Enterprise Prepaid Card** | Card issuance, lifecycle management, wallet operations, async RabbitMQ queues | [Case Study](https://raju-kumar-pandey-portfolio.vercel.app/#work) |
+| **Enterprise Android Apps** | Modern Material 3 UI, MVVM, Retrofit 2, Coroutines, session management, offline validation | [Case Study](https://raju-kumar-pandey-portfolio.vercel.app/#work) |
+| **NBFC Digital Lending** | OTP authentication, credit scoring, dynamic EMI calculation, administrative dashboard | [Case Study](https://raju-kumar-pandey-portfolio.vercel.app/#work) |
 
 <br/>
 
-[![View Full Portfolio](https://img.shields.io/badge/View_Full_Case_Studies-1D4ED8?style=for-the-badge&logo=readthedocs&logoColor=white)](https://raju-kumar-pandey-portfolio.vercel.app)
+[![View Full Portfolio](https://img.shields.io/badge/View_Full_Engineering_Portfolio-1D4ED8?style=for-the-badge&logo=readthedocs&logoColor=white)](https://raju-kumar-pandey-portfolio.vercel.app)
 
 </div>
 
 ---
 
-## Tech Stack
+## Technical Stack Taxonomy
 
 <div align="center">
 
-**Backend**
+**Backend Architecture**
 
 ![Java](https://img.shields.io/badge/Java_17-0F172A?style=for-the-badge&logo=openjdk&logoColor=F97316)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-0F172A?style=for-the-badge&logo=springboot&logoColor=22C55E)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot_3-0F172A?style=for-the-badge&logo=springboot&logoColor=22C55E)
 ![Spring Security](https://img.shields.io/badge/Spring_Security-0F172A?style=for-the-badge&logo=springsecurity&logoColor=22C55E)
-![Hibernate](https://img.shields.io/badge/Hibernate-0F172A?style=for-the-badge&logo=hibernate&logoColor=59666C)
-![JWT](https://img.shields.io/badge/JWT-0F172A?style=for-the-badge&logo=jsonwebtokens&logoColor=white)
-![RabbitMQ](https://img.shields.io/badge/RabbitMQ-0F172A?style=for-the-badge&logo=rabbitmq&logoColor=F97316)
+![Hibernate](https://img.shields.io/badge/Hibernate_ORM-0F172A?style=for-the-badge&logo=hibernate&logoColor=59666C)
+![JPA](https://img.shields.io/badge/Spring_Data_JPA-0F172A?style=for-the-badge&logo=spring&logoColor=6DB33F)
+![JWT](https://img.shields.io/badge/JWT_Authentication-0F172A?style=for-the-badge&logo=jsonwebtokens&logoColor=white)
+![RabbitMQ](https://img.shields.io/badge/RabbitMQ_AMQP-0F172A?style=for-the-badge&logo=rabbitmq&logoColor=F97316)
 
-**Data · Cloud · Quality**
+**Data • Persistence • Testing • DevOps**
 
-![MySQL](https://img.shields.io/badge/MySQL-0F172A?style=for-the-badge&logo=mysql&logoColor=4479A1)
+![MySQL](https://img.shields.io/badge/MySQL_8-0F172A?style=for-the-badge&logo=mysql&logoColor=4479A1)
 ![MongoDB](https://img.shields.io/badge/MongoDB-0F172A?style=for-the-badge&logo=mongodb&logoColor=47A248)
 ![Redis](https://img.shields.io/badge/Redis-0F172A?style=for-the-badge&logo=redis&logoColor=DC382D)
 ![Docker](https://img.shields.io/badge/Docker-0F172A?style=for-the-badge&logo=docker&logoColor=2496ED)
-![JUnit5](https://img.shields.io/badge/JUnit_5-0F172A?style=for-the-badge&logo=junit5&logoColor=25A162)
+![JUnit 5](https://img.shields.io/badge/JUnit_5-0F172A?style=for-the-badge&logo=junit5&logoColor=25A162)
+![Mockito](https://img.shields.io/badge/Mockito-0F172A?style=for-the-badge&logo=testinglibrary&logoColor=white)
 ![Postman](https://img.shields.io/badge/Postman-0F172A?style=for-the-badge&logo=postman&logoColor=FF6C37)
+![JMeter](https://img.shields.io/badge/Apache_JMeter-0F172A?style=for-the-badge&logo=apache&logoColor=D22128)
 
-**Android**
+**Android Mobile Engineering**
 
 ![Kotlin](https://img.shields.io/badge/Kotlin-0F172A?style=for-the-badge&logo=kotlin&logoColor=7F52FF)
-![Compose](https://img.shields.io/badge/Jetpack_Compose-0F172A?style=for-the-badge&logo=jetpackcompose&logoColor=4285F4)
-![MVVM](https://img.shields.io/badge/MVVM-0F172A?style=for-the-badge&logo=android&logoColor=3DDC84)
-![Retrofit](https://img.shields.io/badge/Retrofit-0F172A?style=for-the-badge&logo=square&logoColor=white)
-![Coroutines](https://img.shields.io/badge/Coroutines-0F172A?style=for-the-badge&logo=kotlin&logoColor=7F52FF)
+![Jetpack Compose](https://img.shields.io/badge/Jetpack_Compose-0F172A?style=for-the-badge&logo=jetpackcompose&logoColor=4285F4)
+![MVVM](https://img.shields.io/badge/MVVM_Architecture-0F172A?style=for-the-badge&logo=android&logoColor=3DDC84)
+![Retrofit 2](https://img.shields.io/badge/Retrofit_2-0F172A?style=for-the-badge&logo=square&logoColor=white)
+![Coroutines](https://img.shields.io/badge/Kotlin_Coroutines-0F172A?style=for-the-badge&logo=kotlin&logoColor=7F52FF)
+![Material 3](https://img.shields.io/badge/Material_Design_3-0F172A?style=for-the-badge&logo=materialdesign&logoColor=white)
 
 </div>
 
 ---
 
-## Building in Public
-
-I commit **every day** — small, meaningful pushes across backend practice, DSA, and product demos.
-That’s how this contribution graph gets filled: consistency, not noise.
+## Connect & Collaborate
 
 <div align="center">
 
-<a href="https://github.com/Pandeyraju07">
-  <img src="./assets/streak.svg" height="165" alt="Contribution streak" />
-</a>
-
-<br/><br/>
-
-<img src="https://ghchart.rshah.org/3B82F6/Pandeyraju07" width="760" alt="Contribution graph" />
-
-</div>
-
-**Daily shipping focus**
-- Spring Boot service design & API hardening
-- Secure auth patterns (JWT / RBAC)
-- Kotlin Android + backend integration
-- DSA + system design consistency
-
----
-
-## Let’s Talk
-
-<div align="center">
-
-If you’re hiring for **Java Backend**, **Spring Boot**, or **Android**, I’d love to connect.
+Open to full-time **Java Backend Engineer**, **Spring Boot Developer**, and **Android Engineer** roles.
 
 <br/>
 
-[![Open Portfolio](https://img.shields.io/badge/Open_Portfolio-1D4ED8?style=for-the-badge&logo=safari&logoColor=white)](https://raju-kumar-pandey-portfolio.vercel.app)
+[![Open Portfolio](https://img.shields.io/badge/Open_Live_Portfolio-1D4ED8?style=for-the-badge&logo=safari&logoColor=white)](https://raju-kumar-pandey-portfolio.vercel.app)
 [![Message on LinkedIn](https://img.shields.io/badge/Message_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/raju-kumar-pandey/)
-[![Email Me](https://img.shields.io/badge/Email_Me-111827?style=for-the-badge&logo=gmail&logoColor=EA4335)](mailto:pandeyraju071@gmail.com)
-
-<br/>
-
-<sub>Portfolio · Live Android demos · Resume-ready case studies</sub>
+[![Email Direct](https://img.shields.io/badge/Email_pandeyraju071@gmail.com-111827?style=for-the-badge&logo=gmail&logoColor=EA4335)](mailto:pandeyraju071@gmail.com)
 
 </div>
